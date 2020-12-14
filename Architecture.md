@@ -6,4 +6,4 @@ There is no exact architecture diagram for Dataverse as it is simply a collectio
 
 The data model and table for this specific app is laid out below:
 
-https://github.com/OfficeDev/microsoft-teams-apps-employeeideas/blob/main/Employee%20Ideas%20Data%20Model.png
+![Arch](https://github.com/OfficeDev/microsoft-teams-apps-employeeideas/blob/main/Employee%20Ideas%20Data%20Model.png)
