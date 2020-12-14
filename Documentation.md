@@ -10,8 +10,6 @@ To add campaigns:
 * (Optional) Select Add cover image to add Cover image, and select a cover image of your choice. You can also upload a custom image.
 * Select Save.
 
-## Add idea campaign
-
 ## Edit an idea campaign
 To edit an existing idea campaign:
 * Select the Employee ideas tab in Teams.
