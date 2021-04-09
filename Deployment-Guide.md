@@ -1,3 +1,9 @@
+## 1. Prepare solution
+
+1. Download codebase as ZIP file
+
+
+
 ## 1. Import solution in Dataverse
 
 1.	Log in to make.powerapps.com
